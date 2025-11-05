@@ -160,8 +160,6 @@ This is a learning project, but suggestions are welcome:
 
 - [MDN CSS Display](https://developer.mozilla.org/en-US/docs/Web/CSS/display)
 - [MDN CSS Position](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
-- [CSS Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-- [CSS Grid Guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
 ## 👨‍💻 Author
 
