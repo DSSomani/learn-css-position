@@ -1,0 +1,382 @@
+/* Base Styles */
+body {
+    background-color: rgb(40, 36, 36);
+    color: rgb(188, 180, 168);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: rgb(50, 46, 46);
+    border-radius: 10px;
+}
+nav ul {
+  list-style: none; /* Remove bullet points */
+  margin: 0;
+  padding: 0;
+  text-align: center; /* Center the menu items */
+}
+
+nav ul li {
+  display: inline-block; /* Display list items horizontally */
+  margin: 0 10px; /* Add spacing between items */
+}
+
+nav ul li a {
+  display: block; /* Make the entire link area clickable */
+  padding: 10px 20px;
+  background-color: #eee;
+  color: #333;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  background-color: #ddd;
+}
+section {
+    margin: 40px 0;
+    padding: 20px;
+    background-color: rgb(50, 46, 46);
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    color: rgb(220, 212, 200);
+}
+
+.gallery {
+  text-align: center; /* Center the images */
+}
+
+.gallery img {
+  display: inline-block;
+  background-color: rgba(0,0,0,0.2);
+  width: 200px;
+  height: 150px;
+  margin: 10px;
+  object-fit: cover; /* Maintain aspect ratio and fill the container */
+}
+/* ===================
+   DISPLAY PROPERTY EXAMPLES
+   =================== */
+
+.example-container {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: rgb(60, 56, 56);
+    border-radius: 8px;
+    border-left: 4px solid #4CAF50;
+}
+
+/* Block Elements */
+.block-element {
+    display: block;
+    background-color: #e74c3c;
+    color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Inline Elements */
+.inline-element {
+    display: inline;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 15px;
+}
+
+/* Inline-Block Elements */
+.inline-block-element {
+    display: inline-block;
+    background-color: #9b59b6;
+    color: white;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    width: 15px;
+}
+
+/* Flexbox */
+.flex-container {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(70, 66, 66);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.flex-item {
+    background-color: #f39c12;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    flex: 1;
+}
+
+/* Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 15px;
+    background-color: rgb(70, 66, 66);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.grid-item {
+    background-color: #2ecc71;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ===================
+   POSITIONING EXAMPLES
+   =================== */
+
+.position-container {
+    margin: 30px 0;
+    padding: 20px;
+    background-color: rgb(60, 56, 56);
+    border-radius: 8px;
+    border-left: 4px solid #ff6b6b;
+    position: relative;
+    min-height: 120px;
+}
+
+/* Static Positioning */
+.static-box {
+    position: static;
+    background-color: #34495e;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Relative Positioning */
+.relative-box {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    background-color: #e67e22;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    width: 200px;
+}
+
+/* Absolute Positioning */
+.absolute-parent {
+    position: relative;
+    background-color: rgb(70, 66, 66);
+    padding: 40px;
+    border-radius: 8px;
+    min-height: 100px;
+}
+
+.absolute-box {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #8e44ad;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Fixed Positioning */
+.fixed-box {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: #c0392b;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Sticky Positioning */
+.sticky-box {
+    position: sticky;
+    top: 0;
+    background-color: #16a085;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.content-spacer {
+    height: 300px;
+    background: linear-gradient(45deg, rgb(60, 56, 56), rgb(80, 76, 76));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+/* ===================
+   INTERACTIVE ELEMENTS
+   =================== */
+
+.interactive-section {
+    text-align: center;
+}
+
+.styled-input {
+    background-color: rgb(60, 56, 56);
+    color: rgb(188, 180, 168);
+    border: 2px solid #4CAF50;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    margin: 10px;
+    width: 250px;
+}
+
+.styled-input:focus {
+    outline: none;
+    border-color: #45a049;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+.styled-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    transition: all 0.3s ease;
+}
+
+.styled-button:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.hover-examples {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.hover-box {
+    background-color: #3498db;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.hover-box:hover {
+    background-color: #2980b9;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
+
+.hover-box-2 {
+    background-color: #e74c3c;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+}
+
+.hover-box-2:hover {
+    background-color: #c0392b;
+    transform: rotate(5deg);
+}
+
+.hover-box-2::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.5s ease;
+}
+
+.hover-box-2:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: rgb(30, 26, 26);
+    border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .flex-container {
+        flex-direction: column;
+    }
+    
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .hover-examples {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .styled-input {
+        width: 90%;
+    }
+}

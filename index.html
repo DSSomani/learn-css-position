@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display & Positioning Learning</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <header>
+
+        <h1>CSS Display Property & Positioning Learning</h1>
+        <p>Hello! I am Dharmik Somani - Let's learn CSS together!</p>
+    </header>
+    <div class="gallery">
+        <img src="image1.jpg" alt="Image 111">
+        <img src="image2.jpg" alt="Image 222">
+        <img src="image3.jpg" alt="Image 333">
+    </div>
+    <!-- Display Property Examples -->
+    <section class="display-section">
+        <h2>Display Property Examples</h2>
+
+        <div class="example-container">
+            <h3>Block Elements (display: block)</h3>
+            <div class="block-element">Block Element 1</div>
+            <div class="block-element">Block Element 2</div>
+            <div class="block-element">Block Element 3</div>
+        </div>
+
+        <div class="example-container">
+            <h3>Inline Elements (display: inline)</h3>
+            <span class="inline-element">Inline 1</span>
+            <span class="inline-element">Inline 2</span>
+            <span class="inline-element">Inline 3</span>
+        </div>
+
+        <div class="example-container">
+            <h3>Inline-Block Elements (display: inline-block)</h3>
+            <div class="inline-block-element">Inline-Block 1</div>
+            <div class="inline-block-element">Inline-Block 2</div>
+            <div class="inline-block-element">Inline-Block 3</div>
+        </div>
+
+        <div class="example-container">
+            <h3>Flexbox (display: flex)</h3>
+            <div class="flex-container">
+                <div class="flex-item">Flex Item 1</div>
+                <div class="flex-item">Flex Item 2</div>
+                <div class="flex-item">Flex Item 3</div>
+            </div>
+        </div>
+
+        <div class="example-container">
+            <h3>Grid (display: grid)</h3>
+            <div class="grid-container">
+                <div class="grid-item">Grid 1</div>
+                <div class="grid-item">Grid 2</div>
+                <div class="grid-item">Grid 3</div>
+                <div class="grid-item">Grid 4</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Positioning Examples -->
+    <section class="positioning-section">
+        <h2>Positioning Examples</h2>
+
+        <div class="position-container">
+            <h3>Static Positioning (default)</h3>
+            <div class="static-box">Static Position</div>
+        </div>
+
+        <div class="position-container">
+            <h3>Relative Positioning</h3>
+            <div class="relative-box">Relative Position</div>
+        </div>
+
+        <div class="position-container">
+            <h3>Absolute Positioning</h3>
+            <div class="absolute-parent">
+                Parent (relative)
+                <div class="absolute-box">Absolute Position</div>
+            </div>
+        </div>
+
+        <div class="position-container">
+            <h3>Fixed Positioning</h3>
+            <div class="fixed-box">Fixed Position (scroll to see)</div>
+        </div>
+
+        <div class="position-container">
+            <h3>Sticky Positioning</h3>
+            <div class="sticky-box">Sticky Position (scroll to see effect)</div>
+            <div class="content-spacer">Scroll down to see sticky behavior...</div>
+        </div>
+    </section>
+
+    <!-- Interactive Elements -->
+    <section class="interactive-section">
+        <h2>Interactive Examples</h2>
+        <input type="text" placeholder="Enter your name" class="styled-input">
+        <button class="styled-button">Click Me!</button>
+
+        <div class="hover-examples">
+            <div class="hover-box">Hover Effect 1</div>
+            <div class="hover-box-2">Hover Effect 2</div>
+        </div>
+    </section>
+
+    <!-- Footer with lots of content to enable scrolling -->
+    <footer>
+        <p>Keep scrolling to test positioning effects!</p>
+        <div style="height: 200vh;">Extra content for scrolling...</div>
+    </footer>
+</body>
+
+</html>
