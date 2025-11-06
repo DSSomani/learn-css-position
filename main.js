@@ -31,6 +31,9 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
+    // CSS Playground functionality
+    initializePlayground();
+    
     // Log positioning examples for learning
     console.log("=== CSS POSITIONING EXAMPLES ===");
     console.log("1. Static: Default positioning (normal document flow)");
@@ -101,7 +104,65 @@ document.addEventListener('DOMContentLoaded', function() {
     console.log("- Hover over the colored boxes");
     console.log("- Scroll down to see sticky and fixed positioning");
     console.log("- Open browser dev tools to inspect elements");
+    console.log("- Use the CSS Playground to experiment with styles!");
 });
+
+// CSS Playground Functions
+function initializePlayground() {
+    const cssEditor = document.getElementById('css-editor');
+    const resetButton = document.getElementById('reset-css');
+    const applyButton = document.getElementById('apply-css');
+    const previewContainer = document.querySelector('.preview-container');
+    
+    if (!cssEditor || !resetButton || !applyButton || !previewContainer) {
+        console.log("Playground elements not found");
+        return;
+    }
+    
+    // Store original CSS
+    const defaultCSS = cssEditor.value;
+    
+    // Create style element for live CSS
+    const playgroundStyle = document.createElement('style');
+    playgroundStyle.id = 'playground-styles';
+    document.head.appendChild(playgroundStyle);
+    
+    // Apply CSS function
+    function applyCSSToPlayground(cssText) {
+        try {
+            playgroundStyle.textContent = cssText;
+            console.log("CSS applied successfully");
+        } catch (error) {
+            console.error("Error applying CSS:", error);
+        }
+    }
+    
+    // Live CSS editing (apply as you type)
+    let typingTimer;
+    cssEditor.addEventListener('input', function() {
+        clearTimeout(typingTimer);
+        typingTimer = setTimeout(() => {
+            applyCSSToPlayground(this.value);
+        }, 500); // Apply after 500ms of no typing
+    });
+    
+    // Apply button
+    applyButton.addEventListener('click', function() {
+        applyCSSToPlayground(cssEditor.value);
+    });
+    
+    // Reset button
+    resetButton.addEventListener('click', function() {
+        cssEditor.value = defaultCSS;
+        applyCSSToPlayground(defaultCSS);
+        console.log("CSS reset to default");
+    });
+    
+    // Initialize with default CSS
+    applyCSSToPlayground(defaultCSS);
+    
+    console.log("CSS Playground initialized!");
+}
 
 // CSS Pulse animation for click effects
 const style = document.createElement('style');

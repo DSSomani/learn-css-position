@@ -111,6 +111,65 @@
         </div>
     </section>
 
+    <!-- CSS Playground -->
+    <section class="playground-section">
+        <h2>CSS Playground</h2>
+        <p>Experiment with CSS live! Type your CSS code and see the results instantly.</p>
+        
+        <div class="playground-container">
+            <div class="editor-panel">
+                <h3>CSS Editor</h3>
+                <textarea id="css-editor" placeholder="/* Type your CSS here */
+.preview-container{
+    display:block;
+}
+.playground-element {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 10px;
+    transition: all 0.3s ease;
+}
+
+.playground-element:hover {
+    transform: scale(1.05);
+}">
+.preview-container{
+    display:block;
+}
+.playground-element {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 10px;
+    transition: all 0.3s ease;
+}
+
+.playground-element:hover {
+    transform: scale(1.05);
+}</textarea>
+            </div>
+            
+            <div class="preview-panel">
+                <h3>Live Preview</h3>
+                <div class="preview-container">
+                    <div class="playground-element">Sample Element</div>
+                    <div class="playground-element">Another Element</div>
+                    <p class="playground-text">Some text to style</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="playground-controls">
+            <button id="reset-css" class="styled-button">Reset CSS</button>
+            <button id="apply-css" class="styled-button">Apply CSS</button>
+        </div>
+    </section>
+
     <!-- Footer with lots of content to enable scrolling -->
     <footer>
         <p>Keep scrolling to test positioning effects!</p>

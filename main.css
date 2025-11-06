@@ -108,7 +108,7 @@ h1, h2, h3 {
     border-radius: 5px;
     text-align: center;
     font-weight: bold;
-    width: 15px;
+    /* width: 15px; */
 }
 
 /* Flexbox */
@@ -361,6 +361,102 @@ footer {
     border-radius: 10px;
 }
 
+/* ===================
+   CSS PLAYGROUND
+   =================== */
+
+.playground-section {
+    background-color: rgb(50, 46, 46);
+    border-left: 4px solid #ff9500;
+}
+
+.playground-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.editor-panel, .preview-panel {
+    background-color: rgb(60, 56, 56);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.editor-panel h3, .preview-panel h3 {
+    margin-top: 0;
+    color: #ff9500;
+    text-align: center;
+    border-bottom: 2px solid #ff9500;
+    padding-bottom: 10px;
+}
+
+#css-editor {
+    width: 100%;
+    height: 300px;
+    background-color: rgb(40, 36, 36);
+    color: rgb(188, 180, 168);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    padding: 15px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.4;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+#css-editor:focus {
+    outline: none;
+    border-color: #ff9500;
+    box-shadow: 0 0 10px rgba(255, 149, 0, 0.3);
+}
+
+.preview-container {
+    background-color: rgb(70, 66, 66);
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 300px;
+    border: 2px dashed rgba(255, 255, 255, 0.2);
+}
+
+.playground-element {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 10px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.playground-element:hover {
+    transform: scale(1.05);
+}
+
+.playground-text {
+    color: rgb(188, 180, 168);
+    font-size: 16px;
+    margin: 15px;
+    padding: 10px;
+}
+
+.playground-controls {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.playground-controls .styled-button {
+    margin: 0 10px;
+    background-color: #ff9500;
+}
+
+.playground-controls .styled-button:hover {
+    background-color: #e6851a;
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     .flex-container {
@@ -378,5 +474,13 @@ footer {
     
     .styled-input {
         width: 90%;
+    }
+    
+    .playground-container {
+        grid-template-columns: 1fr;
+    }
+    
+    #css-editor {
+        height: 200px;
     }
 }
