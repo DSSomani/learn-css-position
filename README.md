@@ -2,6 +2,10 @@
 
 A comprehensive, interactive learning environment for mastering CSS Display Properties and Positioning concepts. Created by **Dharmik Somani** for hands-on CSS learning.
 
+## ✨ NEW: Interactive CSS Playground
+
+Experience real-time CSS editing with our brand new **CSS Playground** feature! Write CSS code and see the results instantly in a live preview panel.
+
 ## 🎯 What You'll Learn
 
 ### CSS Display Properties
@@ -38,6 +42,13 @@ learn-css-position/
 ```
 
 ## 🎮 Interactive Features
+
+### CSS Playground 🆕
+- **Live Code Editor** - Write CSS code with syntax highlighting
+- **Real-time Preview** - See your changes instantly (500ms debounce)
+- **Apply & Reset Buttons** - Control your playground environment
+- **Sample Elements** - Pre-built elements to experiment with
+- **Responsive Design** - Works perfectly on mobile devices
 
 ### Visual Examples
 - **Color-coded components** for easy identification
@@ -78,7 +89,14 @@ learn-css-position/
 - **Watch console messages** for learning insights
 - **Experiment** with different property values
 
-### 4. Hands-On Practice
+### 4. CSS Playground Experimentation 🆕
+- **Write custom CSS** in the live code editor
+- **See instant results** in the preview panel
+- **Experiment with different properties** and values
+- **Use the Reset button** to start fresh
+- **Apply button** to manually trigger updates
+
+### 5. Hands-On Practice
 - **Copy code snippets** for your own projects
 - **Modify existing examples** to see different behaviors
 - **Create variations** of the positioning examples
@@ -100,6 +118,12 @@ learn-css-position/
 - **Fixed Box**: Red box that stays in the top-right corner
 - **Sticky Box**: Teal box that sticks to the top when scrolling
 
+### CSS Playground Examples 🆕
+- **Interactive Code Editor**: Write and test CSS in real-time
+- **Sample Elements**: Pre-styled elements ready for experimentation
+- **Live Preview Panel**: See your CSS changes instantly
+- **Responsive Testing**: Works seamlessly on all device sizes
+
 ## 🛠️ Technical Features
 
 ### CSS Techniques Demonstrated
@@ -113,6 +137,8 @@ learn-css-position/
 - DOM manipulation and event handling
 - Interactive form validation
 - Scroll event listeners for positioning demos
+- **CSS Playground with live editing** 🆕
+- **Real-time CSS injection and preview** 🆕
 - Console logging for educational purposes
 - Mobile-friendly touch interactions
 
@@ -132,6 +158,7 @@ learn-css-position/
 1. Master **sticky positioning** behavior
 2. Create **complex layouts** combining multiple techniques
 3. Implement **responsive design** patterns
+4. **Use the CSS Playground** to build custom solutions 🆕
 
 ## 🔧 Customization
 
@@ -141,6 +168,7 @@ Feel free to modify the code to experiment with different concepts:
 - **Modify positioning values** to understand the effects
 - **Add new examples** following the existing patterns
 - **Experiment with animations** and transitions
+- **Use the CSS Playground** to test your own ideas 🆕
 
 ## 📱 Browser Compatibility
 
@@ -174,4 +202,13 @@ This is a learning project, but suggestions are welcome:
 
 **Happy Learning! 🎉**
 
-*Open `index.html` in your browser and start exploring CSS Display Properties and Positioning today!*
+*Open `index.html` in your browser and start exploring CSS Display Properties, Positioning, and our new interactive CSS Playground today!*
+
+## 🚀 Quick Start Guide
+
+1. **Download/Clone** the repository
+2. **Open `index.html`** in any modern browser
+3. **Scroll through** the examples to learn display properties and positioning
+4. **Try the CSS Playground** to experiment with your own CSS code
+5. **Check the browser console** for additional learning insights
+6. **Use Developer Tools** to inspect and modify elements live
