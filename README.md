@@ -44,6 +44,7 @@ learn-css-position/
 - **Hover effects** to see CSS transitions in action
 - **Responsive design** that adapts to different screen sizes
 - **Live demonstrations** of each positioning type
+- **Dark theme interface** for comfortable learning
 
 ### Interactive Elements
 - **Text input** with styled form elements
@@ -56,6 +57,7 @@ learn-css-position/
 - **Real-time element inspection** capabilities
 - **Scroll-triggered effects** for sticky/fixed positioning
 - **Live CSS property demonstrations**
+- **Educational resource links** for extended learning
 
 ## 🔍 How to Use This Project
 
@@ -160,6 +162,7 @@ This is a learning project, but suggestions are welcome:
 
 - [MDN CSS Display](https://developer.mozilla.org/en-US/docs/Web/CSS/display)
 - [MDN CSS Position](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
+- [CSS Basics Learning Roadmap](https://roadmap.sh/ai/course/css-basics-styling-your-web-pages-1762085869924) - Comprehensive CSS learning path
 
 ## 👨‍💻 Author
 
